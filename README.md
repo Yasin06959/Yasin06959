@@ -31,7 +31,7 @@ My long-term goal is to build intelligent software solutions that solve real-wor
 
 ### Internet Society - Network Operations 1
 
-https://api.accredible.com/v1/auth/invite?code=118a2bd6bfefbe12df76&credential_id=368ab7a3-19cc-467f-bfe3-661ad09fd476&url=https%3A%2F%2Fcertificates.isoc.org%2F368ab7a3-19cc-467f-bfe3-661ad09fd476&ident=0caf67cb-6215-479f-8f12-f2f940b4cff3
+[![ISOC Network Operations 1 Certificate](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/certificates/isoc-network-operations-1.png)](https://certificates.isoc.org/368ab7a3-19cc-467f-bfe3-661ad09fd476)
 
 ## 🚀 Goals
 
