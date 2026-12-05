@@ -29,9 +29,9 @@ My long-term goal is to build intelligent software solutions that solve real-wor
 
 [![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/f089c1c1-cd3c-432e-bb55-c69974a3594b)](https://www.boot.dev/certificates/f089c1c1-cd3c-432e-bb55-c69974a3594b)
 
-### internet Society - Network Operations 1
+### Internet Society - Network Operations 1
 
-https://certificates.isoc.org/368ab7a3-19cc-467f-bfe3-661ad09fd476#acc.JBcNYIW2
+https://api.accredible.com/v1/auth/invite?code=118a2bd6bfefbe12df76&credential_id=368ab7a3-19cc-467f-bfe3-661ad09fd476&url=https%3A%2F%2Fcertificates.isoc.org%2F368ab7a3-19cc-467f-bfe3-661ad09fd476&ident=0caf67cb-6215-479f-8f12-f2f940b4cff3
 
 ## 🚀 Goals
 
