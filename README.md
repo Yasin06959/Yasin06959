@@ -29,6 +29,10 @@ My long-term goal is to build intelligent software solutions that solve real-wor
 
 [![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/f089c1c1-cd3c-432e-bb55-c69974a3594b)](https://www.boot.dev/certificates/f089c1c1-cd3c-432e-bb55-c69974a3594b)
 
+### Boot.dev – Python Programming
+
+[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/a755d074-6c69-4dcb-b10c-0b85fa3f734d)](https://www.boot.dev/certificates/a755d074-6c69-4dcb-b10c-0b85fa3f734d)
+
 ### Internet Society - Network Operations 1
 
 [![ISOC Network Operations 1 Certificate](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/certificates/isoc-network-operations-1.png)](https://certificates.isoc.org/368ab7a3-19cc-467f-bfe3-661ad09fd476)
